@@ -28,9 +28,11 @@ https://docs.google.com/document/d/e/2PACX-1vTjKm1nYs3Pa5aPpvzKb35BMHCUzCfUHBNLS
 As I continued to learn about the basics of GitHub, I created a branch of my repository.  The title of the branch is "readme-updates".  I have included a link to the screenshot that displays the branch I created.  
 https://docs.google.com/document/d/e/2PACX-1vRNgm40CcloUzNRIVp7-iZmIn66-F__0LzAAP5BRfg8sPy4Z-wdabwa7ecxV_AoHJlO3X3jI7ku8WsC/pub
 
+**Comparing the Main Repository to a Branch**
+
 After creating a branch, I opened a pull request to compare my main repository to my branch titled, "readme-updates".  I have included a link to the screenshot that displays the comparison between the branch and my repository.  
 https://docs.google.com/document/d/e/2PACX-1vRfXKP-x3lUP3pM4NdJmP1QKzt8BGZ8C-0367kzEaYy_zzM9LiS_J5CAfJRLhDRfj4lxBbG8JjKMqUp/pub
 
 As I tried to create and merge my pull request, it required me to assign a reviewer to view the pull request before merging.  However, I bypassed the review phase and merged the commit anyway. It was definitely a stumble in the road for me.  I was unable to merge the pull request without having it reviewed.  
 
-I have already learned a plethora of information from learning the basics of GitHub.  I am looking forward to writing code and collaborating with others on the Git platform!
+I have already explored a plethora of information from learning the basics of GitHub.  I am looking forward to writing code and collaborating with others on the Git platform!
